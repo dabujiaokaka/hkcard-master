@@ -1,0 +1,8 @@
+{
+  "styles": {
+    "light-editorial": {
+      "speaker": "zh_male_jieshuoxiaoming_uranus_bigtts",
+      "resource_id": "seed-tts-2.0"
+    }
+  }
+}
